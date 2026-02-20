@@ -1,0 +1,60 @@
+1. ¿Qué es React Native? 
+
+Es un framework que sacó Facebook para armar aplicaciones móviles. La verdadera joya de esto es que programas usando JavaScript y React, y ese mismo código te sirve para exportar la app tanto en iOS como en Android. Te ahorras la bronca de tener que programar la app dos veces desde cero.
+
+2. ¿Qué es una aplicación móvil? 
+
+Básicamente, es un programa de software hecho a la medida para celulares o tablets, diseñado para aprovechar el hardware del dispositivo (como la cámara, el touch o el GPS).
+
+Ejemplos: Instagram y Spotify 
+3. Tipos de aplicaciones móviles 
+
+
+Aplicaciones nativas:  Son las que están hechas con el lenguaje oficial de cada marca. Son las más rápidas, fluidas y pesadas.
+
+
+Aplicaciones híbridas:  Son como una página web empaquetada para que parezca app. Se hacen con tecnologías web y te ahorran mucha chamba porque es un solo código para todo, aunque a veces el rendimiento no es tan "fino" como en las nativas.
+
+
+Aplicaciones web:  Son páginas web normales pero adaptadas al cien para verse bien en el celular. No las descargas de la tienda de apps, entras directo desde tu navegador.
+
+
+Diferencia principal:  Radica en cómo están construidas. Las nativas están hechas específicamente para el sistema del teléfono, las híbridas son web disfrazada de app, y las web viven cien por ciento en el navegador.
+
+4. Componentes básicos de React Native 
+
+
+View:  Es la caja principal, haz de cuenta que es el <div> de HTML. Lo usas para agrupar otros elementos y darles diseño o acomodarlos.
+
+
+Text:  Obligatorio si quieres poner letras, títulos o párrafos. Si intentas poner texto suelto sin envolverlo en este componente, te va a tronar la app.
+
+
+Image:  Literalmente para poner fotos, ya sea que las tengas guardadas en los archivos de tu proyecto o que le pases el link de una imagen de internet.
+
+
+TextInput:  Es la barra donde el usuario puede escribir. El típico campo donde metes tu correo, tu contraseña o buscas cosas.
+
+5. useState 
+
+
+¿Qué es?  Es un "Hook" de React. En términos mortales: es una función que te deja guardar y actualizar variables dentro de tu componente.
+
+
+¿Para qué sirve?  Para guardar datos que van a estar cambiando mientras usas la app. Lo chido es que si esa variable cambia (por ejemplo, alguien le da "like" a un post), la pantalla se recarga solita para mostrar el nuevo dato.
+
+
+Ejemplo sencillo: 
+
+const [likes, setLikes] = useState(0); 
+
+6. Lógica en aplicaciones móviles 
+
+
+a) ¿Por qué es importante usar estados en una app?  Porque sin ellos la app no tendría memoria. Los estados le dan vida y hacen que la interfaz sea interactiva y responda a lo que pica el usuario.
+
+
+b) ¿Qué pasaría si una app no tuviera estados dinámicos?  Sería una app completamente aburrida y estática, como una simple foto. No podrías darle like a nada, ni abrir un menú, ni ver cómo aumenta un contador de visualizaciones.
+
+
+c) Menciona un ejemplo real donde usarías estados.  En un carrito de compras de Amazon o Mercado Libre. El estado guarda cuántas cosas llevas, y si agregas unos tenis, el número del carrito se actualiza al momento de 0 a 1.
